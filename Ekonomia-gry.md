@@ -1,8 +1,8 @@
 Wraz z nagordami oraz porażkami z zadań wprowadziliśmy ekonomie gry, która prezentuje się następująco:
-*na start otrzymujemy 2 000 000 złota oraz 5000 żołnierzy
-*za zakończenie zadania sukcesem otrzymujemy 250 000 złota
-*za przegraną tracimy 150 000 złota oraz 150(lub 200) żołnierzy
-*żołnierzy możemy werbować po 100 osób za 100 000 złota
+* na start otrzymujemy 2 000 000 złota oraz 5000 żołnierzy
+* za zakończenie zadania sukcesem otrzymujemy 250 000 złota
+* za przegraną tracimy 150 000 złota oraz 150(lub 200) żołnierzy
+* żołnierzy możemy werbować po 100 osób za 100 000 złota
 
 Smoki:
 * Aby walczyć z Czerwonym Smokiem potrzymujemy 3 000 000 złota oraz 5500 żołnierzy, za wygrana otrzymujemy 500 000 złota, a za przegraną tracimy 1000 żołnierzy
