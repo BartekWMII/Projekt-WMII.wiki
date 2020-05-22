@@ -10,3 +10,5 @@ Smoki:
 * Aby walczyć z Rubinowym Smokiem potrzebujemy 8 000 000 złota oraz 7500 żołnierzy, za wygraną otrzymujemy 2 000 000 złota, a za przegraną tracimy 2000 żołnierzy
 * Aby walczyć z Platynowym Smokiem potrzebujemy 12 500 000 złota oraz 8500 żołnierzy, za wygraną otrzymujemy 2 500 000 złota, a za przegraną tracimy 2500 żołnierzy
 * Aby walczyć z Białym Smokiem potrzebujmemy 20 000 000 złota oraz 10 000 zołnierzy, za wygraną otrzymujemy 10 000 000 złota, oraz kod do tajemniczej komnaty, a za przegraną tracimy 5000 żołnierzy
+
+Ulepszenia:
