@@ -12,3 +12,7 @@ Smoki:
 * Aby walczyć z Białym Smokiem potrzebujmemy 20 000 000 złota oraz 10 000 zołnierzy, za wygraną otrzymujemy 10 000 000 złota, oraz kod do tajemniczej komnaty, a za przegraną tracimy 5000 żołnierzy
 
 Ulepszenia:
+* W mieście są dostępne 3 typy ulepszeń:
+** Ulepszenie skarbca = Każde ulepszenie skarbca zwiększa naszą nagrodę za wygraną misję oraz zmniejsza karę za przegraną misje które odnoszą się do złota
+** Ulepszenie Koszar = Zmniejsza kare za przegrane misje które odnoszą się do wojska/armii
+** Ulepszenie Kopalni = Zwiększa ilość stali otrzymywanej za mniej prawdopodobne wygranie misji
