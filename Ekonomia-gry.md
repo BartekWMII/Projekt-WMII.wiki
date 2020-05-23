@@ -13,6 +13,6 @@ Smoki:
 
 Ulepszenia:
 * W mieście są dostępne 3 typy ulepszeń:
-** Ulepszenie skarbca = Każde ulepszenie skarbca zwiększa naszą nagrodę za wygraną misję oraz zmniejsza karę za przegraną misje które odnoszą się do złota
-** Ulepszenie Koszar = Zmniejsza kare za przegrane misje które odnoszą się do wojska/armii
-** Ulepszenie Kopalni = Zwiększa ilość stali otrzymywanej za mniej prawdopodobne wygranie misji
+* Ulepszenie skarbca = Każde ulepszenie skarbca zwiększa naszą nagrodę za wygraną misję oraz zmniejsza karę za przegraną misje które odnoszą się do złota
+* Ulepszenie Koszar = Zmniejsza kare za przegrane misje które odnoszą się do wojska/armii
+* Ulepszenie Kopalni = Zwiększa ilość stali otrzymywanej za mniej prawdopodobne wygranie misji
