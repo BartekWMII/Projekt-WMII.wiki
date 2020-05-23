@@ -16,3 +16,5 @@ Ulepszenia:
 * Ulepszenie skarbca = Każde ulepszenie skarbca zwiększa naszą nagrodę za wygraną misję oraz zmniejsza karę za przegraną misje które odnoszą się do złota
 * Ulepszenie Koszar = Zmniejsza kare za przegrane misje które odnoszą się do wojska/armii
 * Ulepszenie Kopalni = Zwiększa ilość stali otrzymywanej za mniej prawdopodobne wygranie misji
+* Wzór na każde ulepszenie wygląda następująco: Koszt Stali=(Poziom Ulepszenia*10)+5
+* Wzór na żołnierzy przy stracie= -100+1*PoziomUlepszeniaKoszar
